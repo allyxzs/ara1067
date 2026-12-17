@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1067">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fd0ff"/><stop offset="1" stop-color="#7ef0c1"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#04121c"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<polyline points="52,176 96,118 120,132 188,58" fill="none" stroke="#3fd0ff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58,64 96,118 150,104 192,146" fill="none" stroke="#7ef0c1" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,132 150,104 176,66" fill="none" stroke="#ff7a7a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52" cy="176" r="12" fill="#3fd0ff" stroke="#e8f8ff" stroke-width="4"/>
+<circle cx="58" cy="64" r="11" fill="#7ef0c1" stroke="#e8f8ff" stroke-width="4"/>
+<circle cx="96" cy="118" r="15" fill="#ffffff" stroke="#e8f8ff" stroke-width="4"/>
+<circle cx="188" cy="58" r="12" fill="#3fd0ff" stroke="#e8f8ff" stroke-width="4"/>
+<circle cx="192" cy="146" r="11" fill="#7ef0c1" stroke="#e8f8ff" stroke-width="4"/>
+<text x="120" y="212" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#e8f8ff">ARA 1067</text>
+</svg>
